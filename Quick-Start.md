@@ -121,7 +121,7 @@ Once the file is saved. Execute it using the following command
 powershell -exec bypass import-module .\file.ps1
 ```
 
-The executable can be used directly
+The executable can be downloaded directly
 
 ```
 http://192.168.0.3:8443/cat.png/exe/
