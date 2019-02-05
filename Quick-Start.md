@@ -101,9 +101,9 @@ Based on the configuration file, to generate a payload simply browse to:
 http://192.168.0.3:8443/cat.png
 ```
 
-The endpoint supports several options that can be added to the url http://192.168.0.3:8443/cat.png/type/delay/
+The endpoint supports several options that can be fetch using the following URL `http://192.168.0.3:8443/cat.png/<type>/<delay>/`
 
-`type` supports `msbuild`, `cs`, `ps` and `exe` for now. `delay` is the amount of sleep (in milliseconds) between each callback. Its default value is `10000` (10 seconds).
+`<type>` supports `msbuild`, `cs`, `ps` and `exe` for now. `<delay>` is the amount of sleep (in milliseconds) between each callback. Its default value is `10000` (10 seconds).
 
 The endpoint is also responsible of setting the callback URL based on the `callback-url` defined in the configuration. You can have a proxy in front of your server that have a different URL.
 
