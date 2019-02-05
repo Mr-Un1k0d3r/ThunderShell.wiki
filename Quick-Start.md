@@ -1,6 +1,6 @@
 # Table Of Content
 
-1. Installation
+1. [Installation](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#1-installation)
 2. Configuration
 3. Starting The Server
 4. Using ThunderShell
