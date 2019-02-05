@@ -7,8 +7,8 @@
 4. [Using ThunderShell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#4-using-thundershell)
    * [Generating Payloads](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-generating-payloads)
    * [Getting A Shell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-getting-a-shell)
-   * [CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-cli)
-   * [WEB GUI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-web-gui)
+   * [Using The CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-cli)
+   * [Using The WEB GUI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-web-gui)
 
 
 ## 1. Installation
@@ -130,7 +130,7 @@ The raw C# data can be downloaded and modified manually
 http://192.168.0.3:8443/cat.png/cs/
 ```
 
-### CLI
+### Using The CLI
 The example below executes Windows and Powershell commmands directly without invoking `powershell.exe`. The `fetch` command is used to obfuscate the powershell script. The server will download the data from the link specified, then encrypt it using the RC4 key and send it to the client. The client will then perform decryption and execute the code avoiding network detection.
 
 ```
@@ -281,6 +281,6 @@ URL=http://go.microsoft.com/fwlink/p/?LinkId=255142
 (DESKTOP-2JKIANV DESKTOP-2JKIANV\admin)>>>
 ```
 
-### WEB GUI
+### Using The WEB GUI
 TODO
 
