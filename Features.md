@@ -5,7 +5,7 @@ The client is using a C# unmanaged approach to execute PowerShell code. This all
 ## Network traffic formatting
 (Under development) ThunderShell allows you to configure the network request performed by the client by setting arbitrary headers and changing the format of the data sent to the server.
 
-Default configuration file `profile.json`:
+Default profile configuration file `profile.json`:
 ```
 {
         "headers": {
@@ -37,3 +37,17 @@ ThunderShell can be used through the CLI and the web interface and supports seve
 
 ## Multithreading
 ThunderShell client supports threading, meaning you can execute several commands in parallel on your target. 
+
+## Malleable Configuration
+The tool let you easily configure the headers information to mimic any web server you wish. 
+
+- Splash Page Configuration
+
+  You can customize the "error" page that is returned for each GET request by specifying your HTML template through the 
+  `http-default-404` variable. The file needs to be placed in the `html` folder and dependencies (such as images) in the 
+  `download` folder. By default ThunderShell mimics an IIS server and returns the default IIS server page.
+
+- Delivering Arbitrary Files
+  
+  Everything that is placed in the `download` folder can be downloaded from the web server. For example, 
+  `/root/ThunderShell/download/evil.exe` can be is available at: `http://1.1.1.1:13337/evil.exe`
