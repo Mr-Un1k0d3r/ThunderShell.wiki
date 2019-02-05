@@ -2,7 +2,7 @@
 ## Integrated Unmanaged PowerShell
 The client is using a C# unmanaged approach to execute PowerShell code. This allows the user to execute arbitrary PowerShell commands directly on the shell, without invoking `powershell.exe`
 
-## Network traffic formatting
+## Network Traffic Formatting
 (Under development) ThunderShell allows you to configure the network request performed by the client by setting arbitrary headers and changing the format of the data sent to the server.
 
 Default profile configuration file `profile.json`:
@@ -14,7 +14,7 @@ Default profile configuration file `profile.json`:
                                 "Set-Cookie": "ASP.NET_SessionId={{random}}[32];"
                 },
 
-        "autocommands": ["ipconfig", "route -nr", "netstat -ano", "screenshot"],
+        "autocommands": ["ipconfig", "route -nr", "netstat -ano", "ps"],
         "auto-interact": "on"
 }
 ```
@@ -23,7 +23,7 @@ The `{{random}}[size]` syntax can be used to set arbitrary values at runtime.
 ## Advantage Against Detection
 The "core" RAT doesn't require a second stage to be injected / loaded in memory.
 
-## Integrated Key-logger
+## Integrated Key-Logger
 The RAT contain a integrated key-logger that store all input in memory and send the data directly to our C2 server.
 
 ## Screenshot Capability
@@ -38,16 +38,11 @@ ThunderShell can be used through the CLI and the web interface and supports seve
 ## Multithreading
 ThunderShell client supports threading, meaning you can execute several commands in parallel on your target. 
 
-## Malleable Configuration
-The tool let you easily configure the headers information to mimic any web server you wish. 
+## Splash Page Configuration
+You can customize the "error" page that is returned for each GET request by specifying your HTML template through the 
+`http-default-404` variable. The file needs to be placed in the `html` folder and dependencies (such as images) in the 
+`download` folder. By default ThunderShell mimics an IIS server and returns the default IIS server page.
 
-- Splash Page Configuration
-
-  You can customize the "error" page that is returned for each GET request by specifying your HTML template through the 
-  `http-default-404` variable. The file needs to be placed in the `html` folder and dependencies (such as images) in the 
-  `download` folder. By default ThunderShell mimics an IIS server and returns the default IIS server page.
-
-- Delivering Arbitrary Files
-  
-  Everything that is placed in the `download` folder can be downloaded from the web server. For example, 
-  `/root/ThunderShell/download/evil.exe` can be is available at: `http://1.1.1.1:13337/evil.exe`
+## Delivery Of Arbitrary Files
+Everything that is placed in the `download` folder can be downloaded from the web server. For example, 
+`/root/ThunderShell/download/evil.exe` will be available at: `http://1.1.1.1:13337/evil.exe`
