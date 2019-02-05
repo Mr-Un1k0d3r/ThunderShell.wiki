@@ -19,7 +19,7 @@ Default configuration file `profile.json`:
         "auto-interact": "on"
 }
 ```
-The {{random}}[size] syntax can be used to set arbitrary values at runtime.
+The `{{random}}[size]` syntax can be used to set arbitrary values at runtime.
 
 ## Integrated Key-logger
 The RAT contain a integrated key-logger that store all input in memory and send the data directly to our C2 server.
