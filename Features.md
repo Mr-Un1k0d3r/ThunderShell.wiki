@@ -20,6 +20,9 @@ Default configuration file `profile.json`:
 ```
 The `{{random}}[size]` syntax can be used to set arbitrary values at runtime.
 
+## Advantage Against Detection
+The "core" RAT doesn't require a second stage to be injected / loaded in memory.
+
 ## Integrated Key-logger
 The RAT contain a integrated key-logger that store all input in memory and send the data directly to our C2 server.
 
