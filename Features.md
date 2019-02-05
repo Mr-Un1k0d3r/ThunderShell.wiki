@@ -1,4 +1,3 @@
-# ThunderShell Features
 
 ## Integrated Unmanaged PowerShell
 The client is using a C# unmanaged approach to execute PowerShell code. This allows the user to execute arbitrary PowerShell commands directly on the shell, without invoking `powershell.exe`
