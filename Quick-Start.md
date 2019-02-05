@@ -5,10 +5,10 @@
    * [HTTPS Configuration](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-https-configuration)
 3. [Starting The Server](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#3-starting-the-server)
 4. [Using ThunderShell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#4-using-thundershell)
-   * [Generating Payloads](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-generating-payloads)
-   * [Getting A Shell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-getting-a-shell)
-   * [Using The CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-cli)
-   * [Using The WEB GUI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#-web-gui)
+   * [Generating Payloads](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#generating-payloads)
+   * [Getting A Shell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#getting-a-shell)
+   * [Using The CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#cli)
+   * [Using The WEB GUI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#web-gui)
 
 
 ## 1. Installation
