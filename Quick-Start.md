@@ -14,7 +14,9 @@
 ## 1. Installation
 Oneliner that will fetch ThunderShell and install it.
 
-`git clone https://github.com/Mr-Un1k0d3r/ThunderShell; cd ThunderShell; python3 ThunderShell.py default.json`
+```
+git clone https://github.com/Mr-Un1k0d3r/ThunderShell; cd ThunderShell; python3 ThunderShell.py default.json
+```
 
 ThunderShell will automatically download and install the needed packages upon the first initiation but if you are curious about what it install here is the list:
 ```
