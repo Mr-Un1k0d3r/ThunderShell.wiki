@@ -50,7 +50,9 @@ First, the configuration file needs to be configured properly. Here is an exampl
     "http-profile": "profile.json",
     "http-server": "Microsoft-IIS/7.5",
     "https-cert-path": "cert.pem",
-    "https-enabled": "off",
+    "gui-https-cert-path": "gui-cert.pem",
+    "https-enabled": "on",
+    "gui-https-enabled": "on",
     "max-output-timeout": 5,
     "redis-host": "localhost",
     "redis-port": 6379
@@ -59,10 +61,10 @@ First, the configuration file needs to be configured properly. Here is an exampl
 
 The `server-password` and `encryption-key` are generated automatically after the first successful initiation.
 
-### HTTPS Configuration
+### HTTPS Configuration for both the Web UI and the C2
 
 If `https-enabled` is `on`, `https-cert-path` must point to a PEM file with this structure:
-
+If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file with this structure:
 ```
 -----BEGIN RSA PRIVATE KEY-----
 ... (private key in base64 encoding) ...
