@@ -62,3 +62,11 @@ Known issue:
 * Multiple monitors not always captured by the screenshot not sure why (line 64@85 in stager.cs)
 * When multiple instance of the client is running on a victim machine the key-logger seems to send data sporadically
 ```
+
+### Version 3.1.0 (02/03/2019)
+
+```
+Fixed CSS issues
+Fixed shell command issues
+Code cleaning (still a lot to be clean)
+```
