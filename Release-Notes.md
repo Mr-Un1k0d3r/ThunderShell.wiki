@@ -70,3 +70,9 @@ Fixed CSS issues
 Fixed shell command issues
 Code cleaning (still a lot to be clean)
 ```
+
+### Version 3.1.1 (09/03/2019)
+
+```
+Fixing bug in the command parser
+```
