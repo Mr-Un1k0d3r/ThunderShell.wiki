@@ -158,8 +158,7 @@ The example below executes Windows and PowerShell commmands directly without inv
 ```
 python3 ThunderShell.py default.json MrUn1k0d3r
 
-
-             .#"    =[ ThunderShell 3.1.2 | RingZer0 Team ]=
+             .#"    =[ ThunderShell version 3.1.2 | RingZer0 Team ]=
            .##"
         .###"       __       __    _________    __            __
        ###P        ###|     ###|  ##########|  ###|          ###|
@@ -171,12 +170,11 @@ python3 ThunderShell.py default.json MrUn1k0d3r
     ."             ###|     ###|  ##########|  ###########|  ###########|
 
 
-
-[-] install.lock not found
-[*] Generating new keys
-[+] Current Active session UUID is c8ab130e-9ec1-40d5-a5de-cb7c0ec9698a
-
-[+] Starting web server on 192.168.1.5 port 8080
+        
+[*] Current active CLI session UUID is b2aca334-f33e-409b-a44c-a999fdb2cb7b
+[*] Web GUI Started: http://192.168.1.5:13337
+[*] Web GUI Password: YaWNdpwplLwycqWQDCyruhAFsYjWjnBA
+[*] Starting web server on 192.168.1.5 port 8080
 
 (Main)>>> help
 
