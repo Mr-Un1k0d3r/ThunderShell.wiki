@@ -12,23 +12,12 @@
 
 
 ## 1. Installation
-Oneliner that will fetch ThunderShell and install it.
-
 ```
-git clone https://github.com/Mr-Un1k0d3r/ThunderShell; cd ThunderShell; python3 ThunderShell.py default.json
-```
-
-ThunderShell will automatically download and install the needed packages upon the first initiation. If you are curious about what is being install here is the list:
-```
+git clone https://github.com/Mr-Un1k0d3r/ThunderShell
+cd ThunderShell 
+pip3 install -r requirements.txt
 apt install mono-mcs 
-apt install python3-dev 
-apt install python3-gevent 
-apt install python3-flask 
-apt install python3-pip 
-apt install python3-redis 
-apt install python3-tabulate 
-apt install redis-server 
-python3 -m pip install flask-socketio
+apt install redis-server
 ```
 
 ## 2. Configuration
