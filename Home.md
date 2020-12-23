@@ -9,4 +9,4 @@ Detailed information regarding the functionalities and supported features.
 Information regarding new releases.
 
 ### [To Do](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/To-Do)
-Upcoming Features
+Upcoming features.
