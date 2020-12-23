@@ -49,13 +49,14 @@ Fixed payload fetch method from the GUI.
 
 ```
 What changed:
-* Moved from Python v2 to Python v3.
+
+* Moved from Python v2 to v3.
 * Minor GUI change (server info is now in a box instead of top bar).
 * New screenshot features for the client.
 * All logs can now be viewed from the View Logs feature.
 * Removed splash message at initiation (tested on Ubuntu 18.0.4 & Kali).
 
-Known issue:
+Known issues:
 
 * 4k monitor not fully captured when using screenshot.
 * Multiple monitors not always captured with screenshot. Not sure why (line 64@85 in stager.cs).
