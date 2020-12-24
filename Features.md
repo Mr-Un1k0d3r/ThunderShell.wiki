@@ -21,7 +21,7 @@ Default profile configuration file `profile.json`:
 ```
 The `{{random}}[size]` syntax can be used to set arbitrary values at runtime.
 
-# Domain Fronting
+## Domain Fronting
 
 When the `domain-fronting` variable is set to `on`, the following `domain-fronting-host` value will be set to the host value you choose, which should point to your C2 infrastructure. In this case, `callback-url` should point to the website you are using for your domain fronting.
 
