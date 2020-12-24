@@ -17,7 +17,6 @@ cd ThunderShell
 pip3 install -r requirements.txt
 apt install mono-mcs 
 apt install redis-server
-systemctl start redis-server
 ```
 
 ## 2. Configuration
@@ -80,10 +79,9 @@ If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file w
 ```
 
 ## 3. Starting the server
-
-The server, including the web interface, are started from the CLI:
-
 ```
+systemctl start redis-server
+
 python3 ThunderShell.py default.json MrUn1k0d3r
 
              .#"    =[ ThunderShell version 3.1.2 | RingZer0 Team ]=
