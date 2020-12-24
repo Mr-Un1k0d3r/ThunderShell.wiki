@@ -8,7 +8,6 @@
    * [Generating payloads](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#generating-payloads)
    * [Getting a shell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#getting-a-shell)
    * [Using the CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#using-the-cli)
-   * [Using the web GUI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#using-the-web-gui)
 
 
 ## 1. Installation
