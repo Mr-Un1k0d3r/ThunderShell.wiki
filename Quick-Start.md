@@ -291,6 +291,3 @@ URL=http://go.microsoft.com/fwlink/p/?LinkId=255142
 (DESKTOP-2JKIANV DESKTOP-2JKIANV\admin)>>>
 ```
 
-### Using the web GUI
-Coming soon.
-
