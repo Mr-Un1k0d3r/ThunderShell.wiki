@@ -86,6 +86,26 @@ The server, including the web interface, are started from the CLI:
 
 ```
 python3 ThunderShell.py default.json MrUn1k0d3r
+
+             .#"    =[ ThunderShell version 3.1.2 | RingZer0 Team ]=
+           .##"
+        .###"       __       __    _________    __            __
+       ###P        ###|     ###|  ##########|  ###|          ###|
+     d########"    ###|     ###|  ###|         ###|          ###|
+     ****####"     ###|_____###|  ###|__       ###|          ###|
+       .###"       ############|  ######|      ###|          ###|
+      .##"         ###|     ###|  ###|         ###|          ###|
+     .#"           ###|     ###|  ###|______   ###|_______   ###|_______
+    ."             ###|     ###|  ##########|  ###########|  ###########|
+
+
+        
+[*] Current active CLI session UUID is b2aca334-f33e-409b-a44c-a999fdb2cb7b
+[*] Web GUI Started: http://192.168.1.5:13337
+[*] Web GUI Password: YaWNdpwplLwycqWQDCyruhAFsYjWjnBA
+[*] Starting web server on 192.168.1.5 port 8080
+
+(Main)>>>
 ```
 
 `default.json` is the configuration file. `MrUn1k0d3r` is the username for the session. By default, the HTTP daemon and web GUI will be launched. It can also be started without the httpd daemon and the web GUI using the following switch `-nohttpd` and `-nogui` .
@@ -146,26 +166,6 @@ http://192.168.1.5:8080/cat.png/cs/
 The example below executes Windows and PowerShell commmands directly without invoking `powershell.exe`. The `fetch` command is used to obfuscate the PowerShell script. The server will download the data from the link specified, encrypt it using an RC4 key then send it to the client. The client will then perform decryption and execute the code, while avoiding network detection.
 
 ```
-python3 ThunderShell.py default.json MrUn1k0d3r
-
-             .#"    =[ ThunderShell version 3.1.2 | RingZer0 Team ]=
-           .##"
-        .###"       __       __    _________    __            __
-       ###P        ###|     ###|  ##########|  ###|          ###|
-     d########"    ###|     ###|  ###|         ###|          ###|
-     ****####"     ###|_____###|  ###|__       ###|          ###|
-       .###"       ############|  ######|      ###|          ###|
-      .##"         ###|     ###|  ###|         ###|          ###|
-     .#"           ###|     ###|  ###|______   ###|_______   ###|_______
-    ."             ###|     ###|  ##########|  ###########|  ###########|
-
-
-        
-[*] Current active CLI session UUID is b2aca334-f33e-409b-a44c-a999fdb2cb7b
-[*] Web GUI Started: http://192.168.1.5:13337
-[*] Web GUI Password: YaWNdpwplLwycqWQDCyruhAFsYjWjnBA
-[*] Starting web server on 192.168.1.5 port 8080
-
 (Main)>>> help
 
 Help Menu
