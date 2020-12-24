@@ -18,6 +18,7 @@ cd ThunderShell
 pip3 install -r requirements.txt
 apt install mono-mcs 
 apt install redis-server
+systemctl start redis-server
 ```
 
 ## 2. Configuration
