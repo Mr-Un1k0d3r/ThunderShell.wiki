@@ -66,7 +66,7 @@ You will need to substitute the IP address in `default.json` with the IP address
 
 The `server-password` and `encryption-key` are generated automatically after the first successful initiation.
 
-### HTTPS configuration for the web GUI and C2
+### HTTPS configuration
 
 If `https-enabled` is `on`, `https-cert-path` must point to a PEM file with the structure below:
 If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file with the structure below:
