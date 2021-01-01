@@ -80,8 +80,12 @@ If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file w
 
 ## 3. Starting the server
 ```
-systemctl start redis-server
+redis-server
+```
 
+Split the Terminal horizontally or open a new tab.
+
+```
 python3 ThunderShell.py default.json MrUn1k0d3r
 
              .#"    =[ ThunderShell version 3.1.2 | RingZer0 Team ]=
