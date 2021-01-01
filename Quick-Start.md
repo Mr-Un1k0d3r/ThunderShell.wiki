@@ -66,8 +66,9 @@ The `server-password` and `encryption-key` are generated automatically after the
 
 ### HTTPS configuration
 
-If `https-enabled` is `on`, `https-cert-path` must point to a PEM file with the structure below:
-If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file with the structure below:
+If `https-enabled` is `on`, `https-cert-path` must point to a PEM file with the structure below.
+
+If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file with the structure below.
 ```
 -----BEGIN RSA PRIVATE KEY-----
 ... (private key in base64 encoding) ...
