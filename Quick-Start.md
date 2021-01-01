@@ -15,8 +15,7 @@
 git clone https://github.com/Mr-Un1k0d3r/ThunderShell
 cd ThunderShell 
 pip3 install -r requirements.txt
-apt install mono-mcs 
-apt install redis-server
+apt install -y mono-mcs redis-server
 ```
 
 ## 2. Configuration
