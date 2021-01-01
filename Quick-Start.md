@@ -109,7 +109,9 @@ python3 ThunderShell.py default.json MrUn1k0d3r
 (Main)>>>
 ```
 
-`default.json` is the configuration file. `MrUn1k0d3r` is the username for the session. By default, the HTTP daemon and web GUI will be launched. It can also be started without the httpd daemon and the web GUI using the following switch `-nohttpd` and `-nogui` .
+`default.json` is the configuration file. `MrUn1k0d3r` is the username for the session. 
+By default, the HTTP daemon and web GUI will be launched. 
+It can also be started without the httpd daemon and the web GUI using the following switch `-nohttpd` and `-nogui`.
 
 ## 4. Using ThunderShell
 
