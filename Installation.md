@@ -7,8 +7,6 @@
 * [Getting a shell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#getting-a-shell)  
 * [Using the CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#using-the-cli)
 
-# Installation
-
 ```
 cd /opt/
 git clone https://github.com/Mr-Un1k0d3r/ThunderShell
