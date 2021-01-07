@@ -10,16 +10,17 @@
 * [Using the CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#using-the-cli)
 
 
-## Installation
+# Installation
 
 ```
+cd /opt/
 git clone https://github.com/Mr-Un1k0d3r/ThunderShell
 cd ThunderShell 
 pip3 install -r requirements.txt
 apt install -y mono-mcs redis-server
 ```
 
-## Configuration
+### Configuration
 
 You will need to substitute the IP address in `default.json` with the IP address of your server.
 
@@ -80,7 +81,7 @@ If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file w
 -----END CERTIFICATE-----
 ```
 
-## Starting the server
+### Starting the server
 
 ```
 redis-server
@@ -119,7 +120,7 @@ Where:
 By default, the httpd daemon and web GUI will be launched. The program can also be started without the httpd daemon and the web GUI using the following switches: 
 * `-nohttpd` and `-nogui`
 
-## Using ThunderShell
+# Using ThunderShell
 
 ### Generating payloads
 
@@ -172,6 +173,7 @@ http://192.168.1.5:8080/cat.png/cs/
 ```
 
 ### Using the CLI
+
 The example below executes Windows and PowerShell commmands directly without invoking `powershell.exe`. The `fetch` command is used to obfuscate the PowerShell script. The server will download the data from the link specified, encrypt it using an RC4 key then send it to the client. The client will then perform decryption and execute the code, while avoiding network detection.
 
 ```
@@ -299,4 +301,3 @@ URL=http://go.microsoft.com/fwlink/p/?LinkId=255142
 
 (DESKTOP-2JKIANV DESKTOP-2JKIANV\admin)>>>
 ```
-
