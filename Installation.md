@@ -1,11 +1,4 @@
-[Installation](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#1-installation)  
-[Configuration](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#2-configuration)  
-* [HTTPS configuration](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#https-configuration)  
-[Starting the server](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#3-starting-the-server)  
-[Using ThunderShell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#4-using-thundershell)  
-* [Generating payloads](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#generating-payloads)  
-* [Getting a shell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#getting-a-shell)  
-* [Using the CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#using-the-cli)
+### Installation
 
 ```
 cd /opt/
