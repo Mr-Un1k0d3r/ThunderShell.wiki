@@ -1,16 +1,17 @@
 # Table Of Content
 
-1. [Installation](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#1-installation)
-2. [Configuration](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#2-configuration)
-   * [HTTPS configuration](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#https-configuration)
-3. [Starting the server](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#3-starting-the-server)
-4. [Using ThunderShell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#4-using-thundershell)
-   * [Generating payloads](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#generating-payloads)
-   * [Getting a shell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#getting-a-shell)
-   * [Using the CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#using-the-cli)
+[Installation](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#1-installation)
+[Configuration](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#2-configuration)
+* [HTTPS configuration](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#https-configuration)
+[Starting the server](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#3-starting-the-server)
+[Using ThunderShell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#4-using-thundershell)
+* [Generating payloads](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#generating-payloads)
+* [Getting a shell](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#getting-a-shell)
+* [Using the CLI](https://github.com/Mr-Un1k0d3r/ThunderShell/wiki/Quick-Start#using-the-cli)
 
 
-## 1. Installation
+## Installation
+
 ```
 git clone https://github.com/Mr-Un1k0d3r/ThunderShell
 cd ThunderShell 
@@ -18,7 +19,8 @@ pip3 install -r requirements.txt
 apt install -y mono-mcs redis-server
 ```
 
-## 2. Configuration
+## Configuration
+
 You will need to substitute the IP address in `default.json` with the IP address of your server.
 
 ```
@@ -78,7 +80,8 @@ If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file w
 -----END CERTIFICATE-----
 ```
 
-## 3. Starting the server
+## Starting the server
+
 ```
 redis-server
 ```
@@ -116,7 +119,7 @@ Where:
 By default, the httpd daemon and web GUI will be launched. The program can also be started without the httpd daemon and the web GUI using the following switches: 
 * `-nohttpd` and `-nogui`
 
-## 4. Using ThunderShell
+## Using ThunderShell
 
 ### Generating payloads
 
