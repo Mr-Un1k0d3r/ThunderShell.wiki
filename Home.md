@@ -76,7 +76,7 @@ If `gui-https-enabled` is `on`, `gui-https-cert-path` must point to a PEM file w
 -----END CERTIFICATE-----
 ```
 
-### Starting the server
+### Starting ThunderShell
 
 ```
 redis-server
