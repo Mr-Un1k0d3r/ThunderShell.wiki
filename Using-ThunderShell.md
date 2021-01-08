@@ -17,7 +17,7 @@ http://192.168.1.5:8080/cat.png
 
 The endpoint supports several options that can be fetched using the following URL: `http://192.168.1.5:8443/cat.png/<type>/<delay>/`
 
-`<type>` supports `msbuild`, `cs`, `ps` and `exe`.  
+`<type>` supports `cs`, `exe`, `msbuild` and `ps`.  
 `<delay>` is the amount of sleep in milliseconds between each callback. Its default value is `10000` (10 seconds).
 
 The endpoint is also responsible of setting the callback URL based on the `callback-url` defined in the configuration. 
