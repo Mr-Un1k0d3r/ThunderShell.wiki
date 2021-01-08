@@ -38,7 +38,7 @@ ThunderShell supports multiple users at a time on both the CLI and web server.
 
 ### Screenshot Capability
 
-The screenshot feature supports a multi-screen system and does not create any file on the target.
+This feature supports both single and multi-screen systems.
 
 ### Splash Page Configuration
 
