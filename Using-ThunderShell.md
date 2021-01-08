@@ -55,7 +55,7 @@ http://192.168.1.5:8080/cat.png/cs/
 
 ### Using the CLI
 
-The example below executes Windows and PowerShell commmands directly without invoking `powershell.exe`. The `fetch` command is used to obfuscate the PowerShell script. The server will download the data from the link specified, encrypt it using an RC4 key then send it to the client. The client will then perform decryption and execute the code, while avoiding network detection.
+The example below executes Windows and PowerShell commands directly on the target without invoking `powershell.exe`. The `fetch` command is used to obfuscate the PowerShell script. The server will download the data from the link specified, encrypt it using an RC4 key then send it to the client. The client will then perform decryption and execute the code, while avoiding network detection.
 
 ```
 (Main)>>> help
