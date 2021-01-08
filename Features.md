@@ -11,8 +11,8 @@ Everything that is placed in the `download` folder can be downloaded from the we
 
 When the `domain-fronting` variable is set to `on`, the following `domain-fronting-host` value will be set to the host value you choose, which should point to your C2 infrastructure. In this case, `callback-url` should point to the website you are using for your domain fronting.
 
-Example:
-`domain-fronting-host` set to `myevildomain.com`
+For example:  
+`domain-fronting-host` set to `myevildomain.com`  
 `callback-url` set to `https://google.com`
 
 Will generate the following request to `https://google.com`:
