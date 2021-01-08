@@ -1,11 +1,18 @@
+### Requirements
+
+Redis server is required to run ThunderShell.
+
+```
+sudo apt install -y mono-mcs redis-server
+```
+
 ### Installation
 
 ```
 cd /opt/
 git clone https://github.com/Mr-Un1k0d3r/ThunderShell
 cd ThunderShell 
-pip3 install -r requirements.txt
-apt install -y mono-mcs redis-server
+sudo pip3 install -r requirements.txt
 ```
 
 ### Configuration
