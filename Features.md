@@ -34,7 +34,7 @@ The client supports multithreading. This allows you can execute several commands
 
 ### Multi Users Interface
 
-ThunderShell can be used through the CLI and the web interface. aIt supports several users at a time on both the web interface and CLI.
+ThunderShell can be used with the CLI or web interface and supports several users at a time on both.
 
 ### Screenshot Capability
 
