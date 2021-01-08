@@ -30,7 +30,7 @@ ThunderShell provides typical web traffic and error logs. Chat and commands for 
 
 ### Multithreading
 
-The ThunderShell client supports threading. This allows you can execute several commands in parallel on your victim. 
+The client supports multithreading. This allows you can execute several commands in parallel on the target. 
 
 ### Multi Users Interface
 
@@ -38,7 +38,7 @@ ThunderShell can be used through the CLI and the web interface. aIt supports sev
 
 ### Screenshot Capability
 
-The screenshot feature supports a multi-screen system and does not create any file on a victim machine.
+The screenshot feature supports a multi-screen system and does not create any file on the target.
 
 ### Splash Page Configuration
 
