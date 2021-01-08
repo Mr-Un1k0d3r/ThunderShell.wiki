@@ -26,7 +26,7 @@ The RAT contains an integrated keylogger that stores all input in memory and sen
 
 ### Logging
 
-ThunderShell provides typical web traffic and error logs. Chat and commands for every active session are saved for future reference in the `logs` folder. This folder contains shell output, keylogger feeds and screenshots sorted by date.
+ThunderShell provides typical web traffic and error logs. Chat and commands for every active session are saved for future reference in the `logs` folder. Note, this folder with not be created until there is an active session. It contains shell output, keylogger feeds and screenshots sorted by date.
 
 ### Multithreading
 
