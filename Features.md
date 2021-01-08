@@ -42,8 +42,8 @@ This feature supports both single and multi-screen systems.
 
 ### Splash Page Configuration
 
-You can customize the "error" page that is returned for each GET request by specifying your HTML template through the 
-`http-default-404` variable. The file should be placed in the `html` folder and any  dependencies such as images should be placed in the `download` folder. By default, ThunderShell mimics an IIS server and returns the default IIS server page.
+You can customize the "error page" that is returned for each GET request by specifying your HTML template with the 
+`http-default-404` variable in `default.json`. The file should be placed in the `html` folder. Any  dependencies such as images should be placed in the `download` folder. By default, ThunderShell mimics an IIS server and returns the default IIS server page.
 
 ### Unmanaged PowerShell
 
